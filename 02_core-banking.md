@@ -12,7 +12,10 @@ WebLogicとOracle Exadata Database Serviceによる冗長化に加え、東京�
 <iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/0cd691b13c9a4dc5b7acc2b8596dbee4" title="02_OCI金融リファレンスアーキテクチャ_コアバンキング" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
 
 ## Terraformスクリプト
-Coming Soon
+こちらのTerraformは本リファレンスアーキテクチャで示す構成や考え方を理解するための **参考実装（サンプルコード）** です。  
+使用方法、免責事項についてはフォルダ内のReadmeをご確認ください。
+
+[Terraform サンプル一式をダウンロード](./terraform/core-banking-package.zip)  
 
 <script data-goatcounter="https://ojfsi.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

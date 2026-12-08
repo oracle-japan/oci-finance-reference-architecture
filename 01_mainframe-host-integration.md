@@ -12,7 +12,12 @@ FastConnectによる閉域接続を軸に、データの鮮度、メッセージ
 <iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/b0451a45ad8a4868a7a732d49c85f007" title="01_OCI金融リファレンスアーキテクチャ_メインフレーム・ホスト連携" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
 
 ## Terraformスクリプト
-Coming Soon
+こちらのTerraformは本リファレンスアーキテクチャで示す構成や考え方を理解するための **参考実装（サンプルコード）** です。  
+使用方法、免責事項についてはフォルダ内のReadmeをご確認ください。
+
+[Terraform サンプル一式をダウンロード Messaging編](./terraform/mainframe-host-integration-aync-messaging-package.zip)  
+[Terraform サンプル一式をダウンロード Replication編](./terraform/mainframe-host-integration-data-replication-package.zip)  
+[Terraform サンプル一式をダウンロード Transfer編](./terraform/mainframe-host-integration-file-transfer_package.zip)  
 
 <script data-goatcounter="https://ojfsi.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
