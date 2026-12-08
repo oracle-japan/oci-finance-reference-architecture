@@ -16,7 +16,7 @@ FISC安全対策基準の実務基準について、対策の検討に利用す�
 ・FISC安全対策基準 第13版  
   [fisc_ver13_mappingをダウンロード](./fisc/fisc_ver13_mapping_20260825.xlsx)  
 ・FISC安全対策基準 第14版  
-Coming Soon
+  [fisc_ver14_mappingをダウンロード](./fisc/fisc_ver14_mapping_20261130.xlsx)  
 
 <script data-goatcounter="https://ojfsi.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
